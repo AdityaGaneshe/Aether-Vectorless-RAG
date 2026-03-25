@@ -1,0 +1,19 @@
+Nexus RAG Build Steps
+ Backend Setup
+ Initialize project directory structure (backend, backend/data/graphs, frontend).
+ Create Python virtual environment and requirements.txt.
+ Install Python dependencies and download the spaCy model.
+ Backend Implementation
+ Create backend/concept_extractor.py.
+ Create backend/graph_engine.py.
+ Create backend/traversal.py.
+ Create backend/document_parser.py.
+ Create backend/main.py.
+ Frontend Setup
+ Initialize Vite React project (npm init -y, install dependencies, setup tailwind).
+ Install frontend dependencies (axios, lucide-react, three, @react-three/fiber, etc.).
+ Frontend Implementation
+ Create/Update frontend/src/App.jsx with the monolithic UI code.
+ Clear/Setup index and main JS/CSS files for React.
+ Configuration
+ Create .env file in the root.
